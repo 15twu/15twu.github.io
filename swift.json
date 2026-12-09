@@ -1,0 +1,21 @@
+{
+  "name": "Swift Playground Repo",
+  "identifier": "com.swift.lairepo",
+  "apps": [
+    {
+      "name": "Swift Playground",
+      "bundleIdentifier": "com.apple.playgrounds",
+      "developerName": "Apple",
+      "subtitle": "Learn real coding the fun way",
+      "versions": [
+        {
+          "version": "4.5.1",
+          "date": "2026-12-09",
+          "size": 524288000,
+          "downloadURL": "https://drive.google.com/file/d/1jzZiIKhAEulGQrjDFo9m_z8ggi0wf-DV/view?usp=drivesdk",
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ]
+}
