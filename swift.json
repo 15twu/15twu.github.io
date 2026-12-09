@@ -1,18 +1,23 @@
 {
-  "name": "Swift Playground Repo",
-  "identifier": "com.swift.lairepo",
+  "name": "同學專用 App 源",
+  "identifier": "com.student.appsrepo",
+  "subtitle": "一鍵下載安裝",
+  "description": "自製 Feather / ESign 軟體源",
+  "iconURL": "https://githubusercontent.com",
   "apps": [
     {
       "name": "Swift Playground",
-      "bundleIdentifier": "com.apple.playgrounds",
+      "bundleIdentifier": "com.apple.Playgrounds",
       "developerName": "Apple",
-      "subtitle": "Learn real coding the fun way",
+      "subtitle": "學習編程",
+      "localizedDescription": "Swift Playground iPad / iPhone 版",
+      "iconURL": "https://mzstatic.com",
       "versions": [
         {
-          "version": "4.5.1",
+          "version": "4.7",
           "date": "2026-12-09",
-          "size": 524288000,
-          "downloadURL": "https://drive.google.com/file/d/1jzZiIKhAEulGQrjDFo9m_z8ggi0wf-DV/view?usp=drivesdk",
+          "size": 2500000000,
+          "downloadURL": "https://huggingface.co/datasets/Hello120998/my-apps/resolve/main/Playground.ipa?download=true",
           "minOSVersion": "16.0"
         }
       ]
