@@ -18,7 +18,7 @@
           "version": "1.0",
           "date": "2026-12-17",
           "localizedDescription": "初版發布，支援前置鏡頭手指追蹤與品牌標誌。",
-          "downloadURL": "https://你的連結/SodaRollerAR.ipa",
+          "downloadURL": "https://github.com/15twu/My-ipas-repo-SUB-ME-/raw/refs/heads/main/SodaRollerAR.ipa",
           "size": 15000000
         }
       ],
@@ -44,6 +44,28 @@
           "localizedDescription": "官方版本。",
           "downloadURL": "https://huggingface.co/datasets/Hello120998/my-apps/resolve/main/Playground.ipa",
           "size": 970981376
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "MacOSMod",
+      "bundleIdentifier": "com.example.MacOSMod",
+      "developerName": "15twu",
+      "localizedDescription": "仿 macOS 介面嘅假虛擬器，並內置其他實用輔助／幫手功能。",
+      "iconURL": "https://你的連結/MacOSMod-icon.png",
+      "tintColor": "5E5CE6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-17",
+          "localizedDescription": "初版發布。",
+          "downloadURL": "https://你的連結/MacOSMod.ipa",
+          "size": 15000000
         }
       ],
       "appPermissions": {
