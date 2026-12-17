@@ -1,26 +1,56 @@
 {
-  "name": "同學專用 App 源",
-  "identifier": "com.student.appsrepo",
-  "subtitle": "一鍵下載安裝",
-  "description": "自製 Feather / ESign 軟體源",
-  "iconURL": "https://githubusercontent.com",
+  "name": "15twu 個人 App 源",
+  "identifier": "com.example.15twu.source",
+  "subtitle": "我嘅自製 iOS Apps 合集",
+  "description": "專供下載及更新我自己整嘅所有 App",
+  "iconURL": "https://raw.githubusercontent.com/15twu/cola-games/main/SodaRollerAR/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
   "apps": [
     {
-      "name": "Swift Playground",
-      "bundleIdentifier": "com.apple.Playgrounds",
-      "developerName": "Apple",
-      "subtitle": "學習編程",
-      "localizedDescription": "Swift Playground iPad / iPhone 版",
-      "iconURL": "https://mzstatic.com",
+      "name": "SodaRollerAR",
+      "bundleIdentifier": "com.example.SodaRollerAR",
+      "developerName": "15twu",
+      "localizedDescription": "伸出食指喺鏡頭前郁，用紅、橙、綠三個滾筒幫汽水罐上色！",
+      "iconURL": "https://raw.githubusercontent.com/15twu/cola-games/main/SodaRollerAR/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "E53935",
+      "category": "games",
       "versions": [
         {
-          "version": "4.7",
-          "date": "2026-12-09",
-          "size": 2500000000,
-          "downloadURL": "https://huggingface.co/datasets/Hello120998/my-apps/resolve/main/Playground.ipa?download=true",
-          "minOSVersion": "16.0"
+          "version": "1.0",
+          "date": "2026-12-17",
+          "localizedDescription": "初版發布，支援前置鏡頭手指追蹤與品牌標誌。",
+          "downloadURL": "https://你的連結/SodaRollerAR.ipa",
+          "size": 15000000
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "開啟前置鏡頭以進行隔空手指追蹤油漆滾筒遊戲"
+        }
+      }
+    },
+    {
+      "name": "Swift Playgrounds",
+      "bundleIdentifier": "com.apple.Playgrounds",
+      "developerName": "Apple",
+      "localizedDescription": "喺 iPad 上面直接編寫同測試 SwiftUI App。",
+      "iconURL": "https://upload.wikimedia.org/wikipedia/pt/9/96/App_Store_icon_for_Swift_Playgrounds.png",
+      "tintColor": "007AFF",
+      "category": "developer-tools",
+      "versions": [
+        {
+          "version": "4.5",
+          "date": "2026-12-17",
+          "localizedDescription": "官方版本。",
+          "downloadURL": "https://huggingface.co/datasets/Hello120998/my-apps/resolve/main/Playground.ipa",
+          "size": 970981376
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
-  ]
+  ],
+  "news": []
 }
