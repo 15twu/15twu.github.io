@@ -39,7 +39,7 @@
       "category": "developer-tools",
       "versions": [
         {
-          "version": "4.5",
+          "version": "4.6",
           "date": "2026-12-17",
           "localizedDescription": "官方版本。",
           "downloadURL": "https://huggingface.co/datasets/Hello120998/my-apps/resolve/main/Playground.ipa",
